@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký tài khoản thành viên</title>
+    <link rel="stylesheet" type="text/css" href="bai8_form.css">
+</head>
+<body>
+    <div id="khung_form">
+        <h2>ĐĂNG KÝ TÀI KHOẢN THÀNH VIÊN</h2>
+
+        <form action="#" method="post">
+            <div class="dong_form">
+                <label class="nhan_form" for="hoten">Họ và tên:</label>
+                <input class="o_nhap" type="text" id="hoten" name="hoten" value="Chử Thị Ngọc Ánh">
+            </div>
+
+            <div class="dong_form">
+                <label class="nhan_form" for="tendangnhap">Tên đăng nhập:</label>
+                <input class="o_nhap" type="text" id="tendangnhap" name="tendangnhap" value="ngocanh_apd">
+            </div>
+
+            <div class="dong_form">
+                <label class="nhan_form" for="matkhau">Mật khẩu:</label>
+                <input class="o_nhap" type="password" id="matkhau" name="matkhau" value="123456789">
+            </div>
+
+            <div class="dong_form">
+                <span class="nhan_form">Giới tính:</span>
+                <label><input type="radio" name="gioitinh" value="nam" checked> Nam</label>
+                <label><input type="radio" name="gioitinh" value="nu"> Nữ</label>
+                <label><input type="radio" name="gioitinh" value="khac"> Khác</label>
+            </div>
+
+            <div class="dong_form">
+                <label class="nhan_form" for="tinhthanh">Tỉnh/Thành phố:</label>
+                <select class="o_nhap" id="tinhthanh" name="tinhthanh">
+                    <option value="Hà Nội" selected>Hà Nội</option>
+                    <option value="Hưng Yên">Hưng Yên</option>
+                    <option value="TP. Hồ Chí Minh">TP. Hồ Chí Minh</option>
+                    <option value="Đà Nẵng">Đà Nẵng</option>
+                </select>
+            </div>
+
+            <div class="dong_form">
+                <label class="nhan_form" for="ghichu">Ghi chú:</label>
+                <textarea class="o_nhap_nhieu" id="ghichu" name="ghichu">Nhận thông tin khuyến mãi qua email.</textarea>
+            </div>
+
+            <div class="nhom_nut">
+                <button class="nut_chinh" type="submit">Đăng ký</button>
+                <button class="nut_phu" type="reset">Nhập lại</button>
+                <button class="nut_canhbao" type="button">Hủy bỏ</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

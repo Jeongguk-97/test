@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thực nghiệm thứ tự ưu tiên CSS</title>
+    <link rel="stylesheet" type="text/css" href="bai6_ngoai.css">
+    <style type="text/css">
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F8FAFC;
+            margin: 24px;
+        }
+        h1 {
+            color: #1D5B96;
+            font-size: 20px;
+            text-align: center;
+            margin-bottom: 18px;
+        }
+        p {
+            color: blue;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div style="max-width: 720px; margin: 0 auto; background-color: #FFFFFF; border: 1px solid #94A3B8; padding: 20px;">
+        <h1>THỰC NGHIỆM THỨ TỰ ƯU TIÊN CSS (CASCADING)</h1>
+
+        <p>
+            <strong>Đoạn 1 (Không có Inline Style):</strong> Màu chữ hiển thị <strong>xanh dương</strong> và cỡ chữ <strong>18px</strong> (Internal Style ghi đè External Style), nhưng vẫn giữ nguyên <strong>nền xám nhạt</strong> kế thừa từ tệp External Style (bai6_ngoai.css).
+        </p>
+
+        <p style="color: red;">
+            <strong>Đoạn 2 (Có Inline Style style="color: red;"):</strong> Màu chữ hiển thị <strong>đỏ</strong> (Inline Style ghi đè cả Internal và External), vẫn giữ cỡ chữ 18px từ Internal và nền xám nhạt từ External.
+        </p>
+
+        <p style="background-color: #FEF9C3; border-color: #EAB308; color: #1E293B; font-size: 14px;">
+            <strong>Đoạn 3 (Kết luận quy tắc ưu tiên):</strong> Thứ tự ưu tiên khi định nghĩa cùng thuộc tính trên một thẻ HTML là: <strong>Inline Style &gt; Internal Style &gt; External Style &gt; Browser Default</strong>.
+        </p>
+    </div>
+</body>
+</html>

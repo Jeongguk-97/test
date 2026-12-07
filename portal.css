@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F1F5F9;
+    margin: 20px;
+}
+
+.khung_trang {
+    max-width: 820px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 1px solid #94A3B8;
+    padding: 20px 24px;
+    box-sizing: border-box;
+}
+
+#header_box {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+}
+
+#header_box th {
+    background-color: #0B4F8A;
+    color: #FFFFFF;
+    font-size: 20px;
+    padding: 12px;
+    border: 1px solid #0B4F8A;
+}
+
+#header_box td {
+    background-color: #FFF8C4;
+    color: #1E293B;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    padding: 7px;
+    border: 1px solid #CBD5E1;
+}
+
+#thongtin_sv {
+    text-align: center;
+    font-size: 13px;
+    color: #1E293B;
+    margin: 12px 0 16px 0;
+}
+
+#thongtin_sv a {
+    color: #0B4F8A;
+}
+
+#bang_baitap {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+#bang_baitap th,
+#bang_baitap td {
+    border: 1px solid #475569;
+    padding: 8px 10px;
+}
+
+.tieude_bang th {
+    background-color: #FFFF00;
+    color: #000000;
+    font-weight: bold;
+    text-align: center;
+}
+
+.dong_chan {
+    background-color: #E6F7FF;
+}
+
+.cot_giua {
+    text-align: center;
+    width: 65px;
+}
+
+.cot_link {
+    text-align: center;
+    width: 115px;
+}
+
+.footer_note {
+    text-align: center;
+    font-size: 12px;
+    color: #64748B;
+    border-top: 1px solid #CBD5E1;
+    padding-top: 10px;
+    margin-top: 18px;
+}

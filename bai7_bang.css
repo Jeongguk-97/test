@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8FAFC;
+    margin: 24px;
+}
+
+.khung_bao {
+    max-width: 780px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 1px solid #94A3B8;
+    padding: 20px 24px;
+}
+
+h1 {
+    color: #1D5B96;
+    font-size: 20px;
+    text-align: center;
+    margin: 0 0 18px 0;
+}
+
+table, th, td {
+    width: 92%;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    border: 1px solid #334155;
+    border-collapse: collapse;
+}
+
+table {
+    margin: 0 auto;
+}
+
+th, td {
+    width: auto;
+    padding: 9px 12px;
+}
+
+.hang_tieude {
+    background-color: #FFFF00;
+    text-align: center;
+    font-weight: bold;
+}
+
+.dong_le {
+    background-color: #FFFFFF;
+}
+
+.dong_chan {
+    background-color: #E6F7FF;
+}
+
+.cot_gia {
+    color: #DC2626;
+    text-align: right;
+    font-weight: bold;
+}
+
+.con_hang {
+    color: #16A34A;
+    text-align: center;
+    font-weight: bold;
+}
+
+.het_hang {
+    color: #6B7280;
+    font-style: italic;
+    text-align: center;
+}

@@ -1,0 +1,61 @@
+<html>
+	<head>
+		<title>bai3css</title>
+		<style type="text/css">
+			h1,p,div{
+				font-family:arial
+			}
+			p.xanh{
+				color:blue;
+				font-size:16px;
+			}
+			p.giaban{
+				color:red;
+				font-size:20px;
+				font-weight:bold;
+			}
+			.tim{
+				color:purple;
+				background-color:#FFFFCC;
+				border: 1px solid purpose;
+			}
+			.nutXanh{
+				background-color:blue;
+				color:white;
+				width:140px;
+				height:34px;
+			}
+			div.to{
+				border: 1px solid purple;
+				background-color:#FFFFCC;
+				height:32px;
+				padding:6px;
+				display:flex;
+				align-items:center;
+			}
+			div.nho{
+				border: 1px solid purple;
+				background-color:#FFFFCC;
+				height:26px;
+				padding:6px;
+				display: flex;
+				align-items:center;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Tiêu đề H1 dùng class="xanh" (Style p.xanh KHÔNG có hiệu lực)</h1>
+		<p class="xanh">Đoạn văn P dùng class="xanh" (Style p.xanh CÓ hiệu lực: chữ màu xanh dương, 16px)</p>
+		<p class="giaban">Giá ưu đãi hôm nay: 890.000đ (Áp dụng lớp p.giaban).</p>
+		<div class="to">
+			<h2 class="tim">Tiêu đề H2 dùng class="tim" (Lớp dùng chung CÓ hiệu lực)</h2>
+		</div>
+		<br>
+		<div class="nho">
+			<p class="tim">Đoạn văn P dùng class="tím" (Lớp dùng chung cũng CÓ hiệu lực trên thẻ p).</p>
+		</div>
+		<br>
+		<input class="nutXanh" type="button" name="mua" value="Đặt mua ngay">
+		<input class="nutXanh" type="button" name="giohang" value="Xem giỏ hàng">
+	</body>
+</html>

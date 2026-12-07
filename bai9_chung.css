@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F1F5F9;
+    margin: 24px;
+}
+
+#trang_noi_dung {
+    width: 840px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    padding: 24px 28px;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #1D5B96;
+    font-size: 22px;
+    text-align: center;
+    margin: 0 0 22px 0;
+}
+
+h2 {
+    color: #1E3A8A;
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+div.hop_luuy{
+	color:red;
+}

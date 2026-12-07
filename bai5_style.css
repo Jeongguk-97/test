@@ -1,0 +1,49 @@
+div#header{
+	background-color:#003366;
+	text-align:center;
+	font-family:arial;
+	color: white;
+	padding: 18px;
+}
+a#trang1{
+	color:yellow;
+}
+a#trang2{
+	color:white;
+}
+h2.tim{
+	background-color:#FFCCFF;
+	border: 2px solid purple;
+	color: purple;
+	font-family:arial;
+	padding:10px;
+	font-size:22px;
+	margin-left:8px;
+	margin-right:8px;
+}
+p.xanh{
+	color: #27408B;
+	font-family:arial;
+	font-size:15px;
+}
+p.tim{
+	background-color:#FFCCFF;
+	border: 2px solid purple;
+	color: purple;
+	font-family:arial;
+	padding:8px;
+	font-size:14px;
+	margin-left:8px;
+	margin-right:8px;
+}
+p#footer{
+	background-color: #DDDDDD;
+	text-align: center;
+	font-family:arial;
+	color:grey;
+	border: 1px solid grey;
+	padding:8px;
+}
+div#bo{
+	border: 1px solid grey;
+}
